@@ -1,0 +1,31 @@
+Total Length of Fwd Packets
+Packet Length Variance
+Bwd Packet Length Max
+Packet Length Mean
+Fwd Packet Length Max
+Destination Port
+Init_Win_bytes_forward
+Flow IAT Max
+Flow IAT Std
+Fwd IAT Std
+Fwd Packet Length Mean
+Init_Win_bytes_backward
+Fwd IAT Mean
+PSH Flag Count
+Total Fwd Packets
+Bwd Packet Length Min
+Bwd Packets/s
+Flow Packets/s
+Flow IAT Mean
+Flow Bytes/s
+min_seg_size_forward
+Fwd IAT Min
+Min Packet Length
+Flow Duration
+ACK Flag Count
+Bwd IAT Total
+Bwd IAT Std
+Bwd IAT Mean
+Flow IAT Min
+Fwd Packet Length Min
+Bwd IAT Max
